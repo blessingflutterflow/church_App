@@ -1,0 +1,22 @@
+# Build artifacts / installers (large, regenerated)
+*.apk
+*.aab
+
+# Flutter / Dart build outputs
+demo_app/build/
+demo_app/.dart_tool/
+demo_app/.flutter-plugins
+demo_app/.flutter-plugins-dependencies
+demo_app/.pub-cache/
+demo_app/.pub/
+demo_app/.packages
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
